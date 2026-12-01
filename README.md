@@ -1,5 +1,7 @@
 # Northstar Consulting — Microsoft 365 Administration Lab
 
+## Watch me build this lab on YouTube => [Watch the video](https://www.youtube.com/watch?v=DwFdy6SEuf0)
+
 A simulated small-business deployment in a **Microsoft 365 E5 Developer tenant**, demonstrating skills relevant to  **IT Support and Microsoft 365 administration**. Northstar Consulting is fictional, this project represents independent lab work.
 
 ## Business scenario and demonstrated skills
@@ -34,3 +36,4 @@ Each phase connects the business requirement, configuration, validation, screens
 | 8 | [RBAC, administrative delegation, and auditing](docs/phase-08-rbac-delegation-and-auditing.md) |
 
 
+## Watch me build this lab on YouTube => [Watch the video](https://www.youtube.com/watch?v=DwFdy6SEuf0)
